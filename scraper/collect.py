@@ -298,7 +298,9 @@ def main():
         for q in QUERIES:
             try: items += fn(q)
             except Exception as e: errs.append(f'{name}/{q}: {e.__class__.__name__}')
-    jobs = [(s, tpl, pat, q) for s, tpl, pat in RENDER for q in QUERIES]
+    # 해외 접속을 막는 사이트(2026-12-24 GitHub 서버에서 확인): 포블로그=Cloudflare 봇 확인, 시원뷰=국가 차단, 강남맛집=응답 없음
+    abroad_blocked = {'포블로그', '시원뷰', '강남맛집'} if os.environ.get('GITHUB_ACTIONS') else set()
+    jobs = [(s, tpl, pat, q) for s, tpl, pat in RENDER for q in QUERIES if s not in abroad_blocked]
     with cf.ThreadPoolExecutor(1) as ex:
         fut = ex.submit(modublog)
         r, e = render_all(jobs); items += r; errs += e
