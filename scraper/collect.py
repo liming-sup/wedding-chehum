@@ -210,16 +210,27 @@ def seg_cards(h, link_rx, base):
 
 
 def modublog():
+    """HTTP로 열면 자바스크립트 확인 화면이 나와서(해외 서버) 크롬으로 연다."""
+    from playwright.sync_api import sync_playwright
     out = []
-    for page in range(1, 40):
-        h = get(f'https://www.modublog.co.kr/bbs/board.php?bo_table=product&page={page}')
-        cards = seg_cards(h, r'href="(https://www\.modublog\.co\.kr/product/\d+)(?:\?[^"]*)?"', '')
-        if not cards: break
-        for u, t in cards:
-            if CLOSED.search(t): continue
-            title = fix_title('', t)
-            if '바로체험' in t and not deadline_from_text(t): t += ' 상시'
-            out.append(item('모두블로그', u, title, t))
+    with sync_playwright() as p:
+        kw = {'channel': 'chrome'} if os.environ.get('USE_CHROME') else {}
+        b = p.chromium.launch(**kw)
+        ctx = b.new_context(user_agent=UA, locale='ko-KR')
+        ctx.route('**/*', lambda r: r.abort() if r.request.resource_type in ('image', 'media', 'font') else r.continue_())
+        pg = ctx.new_page()
+        for page in range(1, 40):
+            pg.goto(f'https://www.modublog.co.kr/bbs/board.php?bo_table=product&page={page}', wait_until='domcontentloaded', timeout=45000)
+            try: pg.wait_for_selector('a[href*="/product/"]', timeout=15000)
+            except Exception: pass
+            cards = seg_cards(pg.content(), r'href="(https://www\.modublog\.co\.kr/product/\d+)(?:\?[^"]*)?"', '')
+            if not cards: break
+            for u, t in cards:
+                if CLOSED.search(t): continue
+                title = fix_title('', t)
+                if '바로체험' in t and not deadline_from_text(t): t += ' 상시'
+                out.append(item('모두블로그', u, title, t))
+        b.close()
     return out
 
 
@@ -287,10 +298,12 @@ def main():
         for q in QUERIES:
             try: items += fn(q)
             except Exception as e: errs.append(f'{name}/{q}: {e.__class__.__name__}')
-    try: items += modublog()
-    except Exception as e: errs.append(f'모두블로그: {e.__class__.__name__}')
     jobs = [(s, tpl, pat, q) for s, tpl, pat in RENDER for q in QUERIES]
-    r, e = render_all(jobs); items += r; errs += e
+    with cf.ThreadPoolExecutor(1) as ex:
+        fut = ex.submit(modublog)
+        r, e = render_all(jobs); items += r; errs += e
+        try: items += fut.result()
+        except Exception as e: errs.append(f'모두블로그: {e.__class__.__name__}')
 
     # 정리: 중복 제거, 웨딩 관련만, 마감 안 지난 것만
     prev = {}
