@@ -7,7 +7,7 @@
 - 화면: `index.html` 한 파일. `data.json`을 불러와 그림. 찜·신청 표시는 방문자 브라우저(localStorage)에만 저장.
 - 수집: `scraper/collect.py` → `data.json`. GitHub Actions `.github/workflows/update.yml`이 매일 22:40 UTC(한국 07:40)에 돌리고 바뀌면 커밋.
   - API: 리뷰노트(`/api/v2/campaigns?search=`), 체험뷰(`/v2/campaigns?searchQuery=`)
-  - HTTP 목록: 모두블로그(전체 목록을 넘기며 웨딩만)
+  - 목록 넘기기(크롬): 모두블로그(전체 목록을 넘기며 웨딩만)
   - 브라우저로 그려서 읽음(Playwright): 서울오빠, 강남맛집, 리뷰웨이브, 클립뷰, 시원뷰, 포블로그, enjoeat(모아보기 사이트, 중복이면 원래 사이트 우선)
   - 웨딩 판단: `STRONG`(웨딩 단어) 또는 `CARE`(신부관리·피부관리 등) 정규식. 분류는 `CATS`.
   - 마감 지난 것, `CLOSED`(모집마감·종료) 글자가 있는 카드는 뺀다. 처음 본 날(`first_seen`)이 오늘이면 NEW.
