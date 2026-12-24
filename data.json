@@ -1,12 +1,13 @@
 {
-"updated": "2026-12-24 12:13",
+"updated": "2026-12-24 12:23",
 "date": "2026-12-24",
-"count": 229,
+"count": 255,
 "sites": {
 "리뷰노트": 104,
 "체험뷰": 3,
 "서울오빠": 34,
 "클립뷰": 52,
+"모두블로그": 26,
 "enjoeat": 36
 },
 "errors": [
@@ -15,11 +16,11 @@
 "강남맛집/웨딩관리: TimeoutError",
 "강남맛집/웨딩촬영: TimeoutError",
 "강남맛집/웨딩밴드: TimeoutError",
-"강남맛집/헤어변형: TimeoutError",
+"강남맛집/헤어변형: Error",
 "강남맛집/웨딩: TimeoutError",
 "강남맛집/본식: TimeoutError",
 "강남맛집/커플링: Error",
-"강남맛집/식전영상: Error",
+"강남맛집/식전영상: TimeoutError",
 "강남맛집/웨딩홀: TimeoutError",
 "강남맛집/예복: TimeoutError",
 "강남맛집/답례품: Error",
@@ -273,7 +274,7 @@
 "title": "라페르 에스테틱",
 "region": "서울",
 "deadline": "2026-12-25",
-"apply": 94,
+"apply": 95,
 "recruit": 2,
 "type": "방문",
 "channel": "블로그",
@@ -554,6 +555,32 @@
 "first_seen": "2026-12-22"
 },
 {
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49451",
+"title": "[경북/구미] 결이고은 본사 631기 작은얼굴관리",
+"region": "경북",
+"deadline": "2026-12-27",
+"apply": 4,
+"recruit": 4,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49448",
+"title": "[광주/서구] 결이고은 본사 635기 작은얼굴관리",
+"region": "광주",
+"deadline": "2026-12-27",
+"apply": 4,
+"recruit": 4,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
 "site": "서울오빠",
 "url": "https://www.seoulouba.co.kr/campaign/?c=441576",
 "title": "[기자단] 빛담한복",
@@ -604,6 +631,32 @@
 "channel": "블로그",
 "cat": "gift",
 "first_seen": "2026-12-22"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49441",
+"title": "[대전] 결이고은 본사 316기 작은얼굴관리",
+"region": "대전",
+"deadline": "2026-12-27",
+"apply": 0,
+"recruit": 2,
+"type": "",
+"channel": "릴스",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49443",
+"title": "[대전] 결이고은 본사 627기 작은얼굴관리",
+"region": "대전",
+"deadline": "2026-12-27",
+"apply": 3,
+"recruit": 4,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
 },
 {
 "site": "서울오빠",
@@ -658,6 +711,32 @@
 "first_seen": "2026-12-22"
 },
 {
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49453",
+"title": "[서울/둔촌] 결이고은 본사 633기 작은얼굴관리",
+"region": "서울",
+"deadline": "2026-12-27",
+"apply": 10,
+"recruit": 10,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49452",
+"title": "[서울/반포] 결이고은 본사 632기 작은얼굴관리",
+"region": "서울",
+"deadline": "2026-12-27",
+"apply": 16,
+"recruit": 10,
+"type": "",
+"channel": "인스타",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
 "site": "서울오빠",
 "url": "https://www.seoulouba.co.kr/campaign/?c=441580",
 "title": "[신도림] 쥬아나스킨케어",
@@ -710,6 +789,19 @@
 "first_seen": "2026-12-22"
 },
 {
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49455",
+"title": "[천안] 결이고은 본사 634기 작은얼굴관리",
+"region": "충남",
+"deadline": "2026-12-27",
+"apply": 1,
+"recruit": 4,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
 "site": "서울오빠",
 "url": "https://www.seoulouba.co.kr/campaign/?c=441376",
 "title": "[청담] 초의한복",
@@ -721,6 +813,19 @@
 "channel": "블로그",
 "cat": "dress",
 "first_seen": "2026-12-22"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49444",
+"title": "[청주] 결이고은 본사 628기 작은얼굴관리",
+"region": "충북",
+"deadline": "2026-12-27",
+"apply": 4,
+"recruit": 4,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
 },
 {
 "site": "enjoeat",
@@ -760,6 +865,19 @@
 "channel": "블로그",
 "cat": "dress",
 "first_seen": "2026-12-22"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49445",
+"title": "[평택] 결이고은 본사 629기 작은얼굴관리",
+"region": "경기",
+"deadline": "2026-12-27",
+"apply": 4,
+"recruit": 10,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
 },
 {
 "site": "리뷰노트",
@@ -996,6 +1114,19 @@
 "first_seen": "2026-12-22"
 },
 {
+"site": "enjoeat",
+"url": "https://enjoeat.com/campaign/c/18824339",
+"title": "[대전 서구] 고객님을 위한 최고의 원단과 공정으로 작품성있는 맞춤 정장을 제작한는곳! [바르베라테일러 대전점]",
+"region": "대전",
+"deadline": "2026-12-28",
+"apply": null,
+"recruit": null,
+"type": "",
+"channel": "블로그",
+"cat": "dress",
+"first_seen": "2026-12-24"
+},
+{
 "site": "서울오빠",
 "url": "https://www.seoulouba.co.kr/campaign/?c=421691",
 "title": "[마포] 리앤메이뷰티스튜디오",
@@ -1085,6 +1216,19 @@
 "channel": "블로그",
 "cat": "dress",
 "first_seen": "2026-12-22"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49464",
+"title": "[전주] 결이고은 본사 639기 작은얼굴관리",
+"region": "전북",
+"deadline": "2026-12-28",
+"apply": 3,
+"recruit": 4,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
 },
 {
 "site": "서울오빠",
@@ -1360,6 +1504,19 @@
 "first_seen": "2026-12-22"
 },
 {
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49467",
+"title": "[광주/수완] 결이고은 본사 640기 작은얼굴관리",
+"region": "광주",
+"deadline": "2026-12-29",
+"apply": 1,
+"recruit": 4,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
 "site": "서울오빠",
 "url": "https://www.seoulouba.co.kr/campaign/?c=441746",
 "title": "[대구] 메이한복",
@@ -1371,19 +1528,6 @@
 "channel": "블로그",
 "cat": "dress",
 "first_seen": "2026-12-22"
-},
-{
-"site": "enjoeat",
-"url": "https://enjoeat.com/campaign/c/18824339",
-"title": "[대전 서구] 고객님을 위한 최고의 원단과 공정으로 작품성있는 맞춤 정장을 제작한는곳! [바르베라테일러 대전점]",
-"region": "대전",
-"deadline": "2026-12-29",
-"apply": null,
-"recruit": null,
-"type": "",
-"channel": "블로그",
-"cat": "dress",
-"first_seen": "2026-12-24"
 },
 {
 "site": "enjoeat",
@@ -1503,6 +1647,19 @@
 "first_seen": "2026-12-24"
 },
 {
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49431",
+"title": "[광주서구] 결이고은 본사 308기 웨딩관리",
+"region": "광주",
+"deadline": "2026-12-30",
+"apply": 1,
+"recruit": 2,
+"type": "",
+"channel": "릴스",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
 "site": "enjoeat",
 "url": "https://enjoeat.com/campaign/c/19060898",
 "title": "[대구 달서] 달콤한상회 과일바구니&과일선물세트&이바지",
@@ -1556,6 +1713,19 @@
 },
 {
 "site": "enjoeat",
+"url": "https://enjoeat.com/campaign/c/19193632",
+"title": "[전남 목포] 아름다움 그 이상의 아름다움. 끌리메에서 시작하세요! [끌리메 목포점]",
+"region": "전남",
+"deadline": "2026-12-30",
+"apply": null,
+"recruit": null,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "enjoeat",
 "url": "https://enjoeat.com/campaign/c/18955780",
 "title": "[전북 전주시] 스튜디오 블랜디",
 "region": "전북",
@@ -1565,6 +1735,32 @@
 "type": "",
 "channel": "블로그",
 "cat": "studio",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49433",
+"title": "[천안] 결이고은 본사 310기 작은얼굴관리",
+"region": "충남",
+"deadline": "2026-12-30",
+"apply": 0,
+"recruit": 2,
+"type": "",
+"channel": "릴스",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49432",
+"title": "[청주] 결이고은 본사 309기 작은얼굴관리",
+"region": "충북",
+"deadline": "2026-12-30",
+"apply": 0,
+"recruit": 2,
+"type": "",
+"channel": "릴스",
+"cat": "care",
 "first_seen": "2026-12-24"
 },
 {
@@ -1605,19 +1801,6 @@
 "channel": "블로그",
 "cat": "studio",
 "first_seen": "2026-12-22"
-},
-{
-"site": "enjoeat",
-"url": "https://enjoeat.com/campaign/c/19193632",
-"title": "[전남 목포] 아름다움 그 이상의 아름다움. 끌리메에서 시작하세요! [끌리메 목포점]",
-"region": "전남",
-"deadline": "2026-12-31",
-"apply": null,
-"recruit": null,
-"type": "",
-"channel": "블로그",
-"cat": "care",
-"first_seen": "2026-12-24"
 },
 {
 "site": "리뷰노트",
@@ -1963,7 +2146,7 @@
 "title": "스파 수이",
 "region": "서울",
 "deadline": "2027-01-01",
-"apply": 98,
+"apply": 99,
 "recruit": 5,
 "type": "방문",
 "channel": "블로그",
@@ -2119,7 +2302,7 @@
 "title": "대구 우링 커플링반지공방",
 "region": "대구",
 "deadline": "2027-01-02",
-"apply": 11,
+"apply": 12,
 "recruit": 10,
 "type": "방문",
 "channel": "블로그",
@@ -2210,7 +2393,7 @@
 "title": "압구정CN스튜디오",
 "region": "서울",
 "deadline": "2027-01-02",
-"apply": 20,
+"apply": 21,
 "recruit": 3,
 "type": "방문",
 "channel": "블로그",
@@ -2223,7 +2406,7 @@
 "title": "컬러블리스 퍼스널컬러&체형&웨딩 동탄호수공원점",
 "region": "경기",
 "deadline": "2027-01-02",
-"apply": 52,
+"apply": 53,
 "recruit": 5,
 "type": "방문",
 "channel": "블로그",
@@ -2336,8 +2519,8 @@
 },
 {
 "site": "클립뷰",
-"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1749023083",
-"title": "[가나/블로그] 오색 국수 답례품 고급 오색 국수 답례품 고급 돌잔치 결혼식 답례품 말다2호 9012666962",
+"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1755753847",
+"title": "[가나/블로그] 가나오색 수연소면 돌 결혼식 기업 답례품 고급 소규모 가나오색 수연소면 돌 결혼식 기업 답례품 고급 소규모 선물세트 가나찐육수",
 "region": "전국·배송",
 "deadline": null,
 "apply": null,
@@ -2345,7 +2528,20 @@
 "type": "배송",
 "channel": "블로그",
 "cat": "gift",
-"first_seen": "2026-12-22"
+"first_seen": "2026-12-24"
+},
+{
+"site": "클립뷰",
+"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1737450901",
+"title": "[가나/블로그] 럭셔리 소규모 결혼식 돌답례품 럭셔리 소규모 결혼식 돌답례품 칠순 환갑답례품 명절선물세트 수연1호",
+"region": "전국·배송",
+"deadline": null,
+"apply": null,
+"recruit": null,
+"type": "배송",
+"channel": "블로그",
+"cat": "gift",
+"first_seen": "2026-12-24"
 },
 {
 "site": "클립뷰",
@@ -2361,6 +2557,19 @@
 "first_seen": "2026-12-22"
 },
 {
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49419",
+"title": "[경기/구리] 약손명가 구리갈매역점 15기 스페셜 웨딩관리",
+"region": "경기",
+"deadline": null,
+"apply": 6,
+"recruit": 2,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
 "site": "클립뷰",
 "url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1763450208",
 "title": "[과자/블로그] 수제 사브레 과자 쿠키 세트 답례품 수제 사브레 과자 쿠키 세트 답례품 결혼식 돌잔치 선물 12075520114",
@@ -2374,17 +2583,17 @@
 "first_seen": "2026-12-22"
 },
 {
-"site": "클립뷰",
-"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1775542615",
-"title": "[과자/블로그] 수제 피칸파이 사브레 과자 수제 피칸파이 사브레 과자 쿠키 도시락 세트 간식 답례품 결혼식 돌잔치 선물 12828778304",
-"region": "전국·배송",
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49463",
+"title": "[광명/부천] 결이고은 본사 638기 작은얼굴관리",
+"region": "경기",
 "deadline": null,
-"apply": null,
-"recruit": null,
-"type": "배송",
+"apply": 4,
+"recruit": 8,
+"type": "",
 "channel": "블로그",
-"cat": "gift",
-"first_seen": "2026-12-22"
+"cat": "care",
+"first_seen": "2026-12-24"
 },
 {
 "site": "클립뷰",
@@ -2398,6 +2607,32 @@
 "channel": "블로그",
 "cat": "studio",
 "first_seen": "2026-12-22"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49440",
+"title": "[노원/문정/잠실새내/건대] 결이고은 본사 315기 작은얼굴관리",
+"region": "서울",
+"deadline": null,
+"apply": 4,
+"recruit": 8,
+"type": "",
+"channel": "릴스",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49460",
+"title": "[노원/문정/잠실새내/왕십리/여의도] 결이고은 본사 636기 작은얼굴관리",
+"region": "서울",
+"deadline": null,
+"apply": 18,
+"recruit": 19,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
 },
 {
 "site": "클립뷰",
@@ -2518,6 +2753,19 @@
 },
 {
 "site": "클립뷰",
+"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1746606037",
+"title": "[미담/블로그] 호두정과 답례품 호두강정 선물 세트 호두정과 답례품 호두강정 선물 세트 견과류 결혼식 사각타입 5499752958",
+"region": "전국·배송",
+"deadline": null,
+"apply": null,
+"recruit": null,
+"type": "배송",
+"channel": "블로그",
+"cat": "gift",
+"first_seen": "2026-12-24"
+},
+{
+"site": "클립뷰",
 "url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1747817221",
 "title": "[미담/블로그] 호두정과 답례품 호두강정 선물 호두정과 답례품 호두강정 선물 세트 견과류 결혼식 보자기타입 4934842035",
 "region": "전국·배송",
@@ -2541,6 +2789,45 @@
 "channel": "블로그",
 "cat": "gift",
 "first_seen": "2026-12-22"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49439",
+"title": "[부산/서면/해운대] 결이고은 본사 314기 작은얼굴관리",
+"region": "부산",
+"deadline": null,
+"apply": 1,
+"recruit": 4,
+"type": "",
+"channel": "릴스",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49459",
+"title": "[부산/서면/해운대] 결이고은 본사 635기 작은얼굴관리",
+"region": "부산",
+"deadline": null,
+"apply": 2,
+"recruit": 20,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49273",
+"title": "[부산/하단] 수연에스테틱 53기 전신수분관리",
+"region": "부산",
+"deadline": null,
+"apply": 4,
+"recruit": 13,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
 },
 {
 "site": "클립뷰",
@@ -2752,6 +3039,19 @@
 },
 {
 "site": "클립뷰",
+"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1759213679",
+"title": "[쌀콤/블로그] 답례품 수제쿠키 샤브레 돌잔치 결혼 선물 디저트 간식 답례 답례품 수제쿠키 샤브레 돌잔치 결혼 선물 디저트 간식 답례 어린이집답",
+"region": "전국·배송",
+"deadline": null,
+"apply": null,
+"recruit": null,
+"type": "배송",
+"channel": "블로그",
+"cat": "gift",
+"first_seen": "2026-12-24"
+},
+{
+"site": "클립뷰",
 "url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1735176389",
 "title": "[엠투/블로그] 포토 테이블 액자 메탈 사진 액자 웨딩 포토 테이블 액자",
 "region": "전국·배송",
@@ -2790,6 +3090,19 @@
 "first_seen": "2026-12-22"
 },
 {
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49436",
+"title": "[일산/부천] 결이고은 본사 313기 작은얼굴관리",
+"region": "경기",
+"deadline": null,
+"apply": 1,
+"recruit": 4,
+"type": "",
+"channel": "릴스",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
 "site": "클립뷰",
 "url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1742281999",
 "title": "[제이/블로그] 답례품스티커 감사스티커 웨딩 결혼 백일 답례품스티커 감사스티커 웨딩 결혼 백일 돌잔치 소량대량 원형스티커 11501453794",
@@ -2801,6 +3114,32 @@
 "channel": "블로그",
 "cat": "gift",
 "first_seen": "2026-12-22"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49434",
+"title": "[천호/목동/사당/시청/용산] 결이고은 본사 311기 작은얼굴관리",
+"region": "서울",
+"deadline": null,
+"apply": 3,
+"recruit": 8,
+"type": "",
+"channel": "릴스",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49449",
+"title": "[천호/목동/사당/시청/용산] 결이고은 본사 630기 작은얼굴관리",
+"region": "서울",
+"deadline": null,
+"apply": 13,
+"recruit": 16,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
 },
 {
 "site": "클립뷰",
@@ -2869,8 +3208,8 @@
 },
 {
 "site": "클립뷰",
-"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1770013217",
-"title": "[킴스/블로그] 실용적인 답례품 세트 결혼식 퇴사 돌잔치 실용적인 답례품 세트 결혼식 퇴사 돌잔치 승진 양말 선물 13005220746",
+"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1750822193",
+"title": "[킴스/블로그] 덧신 페이크삭스 패션 여름 양말 선물세트(4켤레) 덧신 페이크삭스 패션 여름 양말 선물세트(4켤레) 어린이집 결혼 직장 단체 답",
 "region": "전국·배송",
 "deadline": null,
 "apply": null,
@@ -2878,38 +3217,12 @@
 "type": "배송",
 "channel": "블로그",
 "cat": "gift",
-"first_seen": "2026-12-22"
-},
-{
-"site": "클립뷰",
-"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1770689673",
-"title": "[킴스/블로그] 실용적인 답례품 세트 결혼식 퇴사 실용적인 답례품 세트 결혼식 퇴사 돌잔치 승진 양말 13007301433",
-"region": "전국·배송",
-"deadline": null,
-"apply": null,
-"recruit": null,
-"type": "배송",
-"channel": "블로그",
-"cat": "gift",
-"first_seen": "2026-12-22"
+"first_seen": "2026-12-24"
 },
 {
 "site": "클립뷰",
 "url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1750214324",
 "title": "[킴스/블로그] 양말 선물 세트 어린이집 결혼식 퇴사 조문 양말 선물 세트 어린이집 결혼식 퇴사 조문 단체 학생 답례품 11883521316",
-"region": "전국·배송",
-"deadline": null,
-"apply": null,
-"recruit": null,
-"type": "배송",
-"channel": "블로그",
-"cat": "gift",
-"first_seen": "2026-12-22"
-},
-{
-"site": "클립뷰",
-"url": "https://xn--5y2bw0fi0u.kr/campaign.php?cp_id=1757658353",
-"title": "[킴스/블로그] 양말 세트 어린이집 결혼식 간호사 양말 세트 어린이집 결혼식 간호사 직장퇴사 조문 단체 학생 선물 답례품 12371480820",
 "region": "전국·배송",
 "deadline": null,
 "apply": null,
@@ -2996,6 +3309,32 @@
 "channel": "블로그",
 "cat": "studio",
 "first_seen": "2026-12-22"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49461",
+"title": "[합정/압구정/선릉/성신여대] 결이고은 본사 637기 작은얼굴관리",
+"region": "서울",
+"deadline": null,
+"apply": 20,
+"recruit": 16,
+"type": "",
+"channel": "블로그",
+"cat": "care",
+"first_seen": "2026-12-24"
+},
+{
+"site": "모두블로그",
+"url": "https://www.modublog.co.kr/product/49435",
+"title": "[합정/압구정/선릉] 결이고은 본사 312기 작은얼굴관리",
+"region": "서울",
+"deadline": null,
+"apply": 2,
+"recruit": 6,
+"type": "",
+"channel": "릴스",
+"cat": "care",
+"first_seen": "2026-12-24"
 },
 {
 "site": "enjoeat",
